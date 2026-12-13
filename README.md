@@ -2,8 +2,6 @@
 
 > WeCode Coding Club Project 6 · AI evaluation
 
-**Status: idea.** The team has not started yet. This page explains the idea. We will decide the details together.
-
 ## The idea
 
 Many developers now ask AI to review their code. But how good is it? Does it find real bugs? Does it invent bugs that are not there?
